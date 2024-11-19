@@ -55,31 +55,31 @@ These data sources are all considered in the following sections.
 
 As mentioned above in Section 3, survey data relevant to the topic of music, society, and citizenship exist on both the EU and national levels. The following table summarises relevant EU-level data controllers, datasets, conditions for microdata access, along with a link to metadata or technical information. Additional datasets may be added as the work package progresses.
 
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|-------|-------|-------|-------|-------|-------|-------|--------------------|-------|
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | **Survey**         |     | **Controller** |     | **Microdata access** |     | **Metadata or description**                                            |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | LFS                |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/lfsa_esms.htm          |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | AES 2007, 2011     |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/trng_aes_12m0_esms.htm |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | EU-SILC 2008, 2015 |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/ilc_sieusilc.htm       |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | ICT 2012-2017      |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm        |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | HETUS              |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/tus_esms.htm           |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | HBS                |     | Eurostat       |     | Formal application   |     | https://ec.europa.eu/eurostat/cache/metadata/en/hbs_esms.htm           |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | EB67.1             |     | GESIS          |     | Open access          |     | https://search.gesis.org/research_data/ZA4529                          |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | EB79.2             |     | GESIS          |     | Open access          |     | https://search.gesis.org/research_data/ZA5688                          |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | EB88.1             |     | GESIS          |     | Open access          |     | https://search.gesis.org/research_data/ZA6925                          |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
-|     | PISA 2018          |     | OECD           |     | Open access          |     | https://www.oecd.org/pisa/data/pisa2018technicalreport/                |     |
-|     |                    |     |                |     |                      |     |                                                                        |     |
+|  |  |  |  |  |  |  |  |  |
+|----|----|----|----|----|----|----|----|----|
+|  |  |  |  |  |  |  |  |  |
+|  | **Survey** |  | **Controller** |  | **Microdata access** |  | **Metadata or description** |  |
+|  |  |  |  |  |  |  |  |  |
+|  | LFS |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/lfsa_esms.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | AES 2007, 2011 |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/trng_aes_12m0_esms.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | EU-SILC 2008, 2015 |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/ilc_sieusilc.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | ICT 2012-2017 |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | HETUS |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/tus_esms.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | HBS |  | Eurostat |  | Formal application |  | https://ec.europa.eu/eurostat/cache/metadata/en/hbs_esms.htm |  |
+|  |  |  |  |  |  |  |  |  |
+|  | EB67.1 |  | GESIS |  | Open access |  | https://search.gesis.org/research_data/ZA4529 |  |
+|  |  |  |  |  |  |  |  |  |
+|  | EB79.2 |  | GESIS |  | Open access |  | https://search.gesis.org/research_data/ZA5688 |  |
+|  |  |  |  |  |  |  |  |  |
+|  | EB88.1 |  | GESIS |  | Open access |  | https://search.gesis.org/research_data/ZA6925 |  |
+|  |  |  |  |  |  |  |  |  |
+|  | PISA 2018 |  | OECD |  | Open access |  | https://www.oecd.org/pisa/data/pisa2018technicalreport/ |  |
+|  |  |  |  |  |  |  |  |  |
 
 Aggregated Eurostat data will be accessed via the *eurostat* package and processed using R, whereas microdata will be imported into R and processed.
 
