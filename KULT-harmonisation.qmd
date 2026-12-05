@@ -225,12 +225,12 @@ Labelling is important for tabular and visual data presentations and serves as a
 
 In the tidyverse dialect of R, snake_case is preferred to other languages' CamelCase, so we give snake case variable names. When naming the variables, the following considerations are used:
 
--   Avoid non-ASCII characters, such as Slovak special characters, because they may not be available in all programming IDEs
--   Because programming languages are derived from English, it is easier to use English language names; the use of English variable names will increase code readability
--   Avoid any characters that computer languages interpret with a special meaning or represent differently, and never use a `space`, `!`, `~`, `*`, `%`, `+` and other mathematical symbols in variable names (Pro tip: use similar filenames on your computer so that they remain portable between Linux, Mac, BSD and Windows systems and cloud storages.)
--   The same concept, such as `concert` or `total` should always be `concert` (or performance, but consistently) and `total` (and not sum, or the other way around, only sum but not total)
--   For the abbreviations of sentences or statements, use a practical word order to benefit from the use of tidyselect functions such as starts_with, ends_with; for example, it is common practice to put the language or geographic reference as a suffix to the end (and not as a prefix to the beginning), such as `concert_total_sk`, enabling the selector ends_with("sk")
--   Whenever possible, avoid the use of capitalisation; the selectors will not work if Slovakia is sometimes abbreviated as `SK` and sometimes as `sk` or even `Sk`.
+- Avoid non-ASCII characters, such as Slovak special characters, because they may not be available in all programming IDEs
+- Because programming languages are derived from English, it is easier to use English language names; the use of English variable names will increase code readability
+- Avoid any characters that computer languages interpret with a special meaning or represent differently, and never use a `space`, `!`, `~`, `*`, `%`, `+` and other mathematical symbols in variable names (Pro tip: use similar filenames on your computer so that they remain portable between Linux, Mac, BSD and Windows systems and cloud storages.)
+- The same concept, such as `concert` or `total` should always be `concert` (or performance, but consistently) and `total` (and not sum, or the other way around, only sum but not total)
+- For the abbreviations of sentences or statements, use a practical word order to benefit from the use of tidyselect functions such as starts_with, ends_with; for example, it is common practice to put the language or geographic reference as a suffix to the end (and not as a prefix to the beginning), such as `concert_total_sk`, enabling the selector ends_with("sk")
+- Whenever possible, avoid the use of capitalisation; the selectors will not work if Slovakia is sometimes abbreviated as `SK` and sometimes as `sk` or even `Sk`.
 
 It is likely that the variable labels and variable names will be canonised after using the data a bit.
 
@@ -392,8 +392,8 @@ The DDIwR package [@r_package_DDIwR] aims to manage better the surveying workflo
 
 Global namespaces and authority files are, by design, machine-actionable; they can be read by humans, activating a html representation for human browsing and an RDF serialisation for data applications. We will encourage the use of at least two PIDs for each observational unit, following the best practices that will be elaborated in greater detail in 5.1.
 
--   We will use either ISNI or VIAF identifiers for natural and legal persons. The use of ISNI is paid, and the organisation itself must initiate it. The use of VIAF is free because it is a public service of the Slovak National Library, but it goes through a curation process. For our purposes, they are equally good and they can be used interchangeably.
+- We will use either ISNI or VIAF identifiers for natural and legal persons. The use of ISNI is paid, and the organisation itself must initiate it. The use of VIAF is free because it is a public service of the Slovak National Library, but it goes through a curation process. For our purposes, they are equally good and they can be used interchangeably.
 
--   We will also use a QID for data coordination. The QID is a globally unique identifier in Wikidata and Dbpedia. They are used in the statistical, research and cultural heritage domains as temporary or necessary global IDs when the use of an authority file is not possible or takes a long time (for example, we have to encourage each orchestra to obtain its own ISNI number.)
+- We will also use a QID for data coordination. The QID is a globally unique identifier in Wikidata and Dbpedia. They are used in the statistical, research and cultural heritage domains as temporary or necessary global IDs when the use of an authority file is not possible or takes a long time (for example, we have to encourage each orchestra to obtain its own ISNI number.)
 
 The use of Wikidata is getting more and more common among knowledge organisations and even EU organisations. Originally developed as a reconciliation tool for Wikipedia, Europeana already recognised its value for pan-European data harmonisation in 2015. Since that, it had been used as a decentralised, curated, shared authority control system in several European countries. We think that VIAF is the most suitable authority control, but the flexibility and functionality of Wikidata makes it a worthy parallel system in itself [@bianchini_beyond_2021; @van_veen_wikidata_2019; @rossenova_wikidata_2022] We reached out to the Wikimedia Foundation and *WMSK*, former official legal name *Wikimedia Slovenská republika* to not only use their open source product, i.e, Wikibase for authority control reconciliation, but as a tool to push our knowledge and our namespace to the Wikidata. [@fagerving_wikidata_2023]
